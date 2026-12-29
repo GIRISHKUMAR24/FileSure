@@ -134,28 +134,6 @@
     color: #f5f0e6;
   }
 
-  /* Disclaimer banner — warm muted sand in Light, dark charcoal-warm in Dark */
-  .disclaimer-banner {
-    background-color: #ece3d0;
-    border-color: #cbbfa8;
-    color: #111111;
-    @apply mb-10 flex items-start gap-3 rounded-xl border px-4 py-3 sm:px-5;
-  }
-  .disclaimer-badge {
-    background-color: #111111;
-    color: #f5f0e6;
-    @apply mt-0.5 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[11px] font-bold leading-none;
-  }
-  [data-theme='dark'] .disclaimer-banner {
-    background-color: #14120f;
-    border-color: #332e26;
-    color: #f5f0e6;
-  }
-  [data-theme='dark'] .disclaimer-badge {
-    background-color: #f59e0b;
-    color: #14120f;
-  }
-
   /* Segmented control toggles */
   .segmented {
     @apply inline-flex rounded-full border border-line bg-surface p-1;

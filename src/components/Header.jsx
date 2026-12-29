@@ -50,17 +50,6 @@ export default function Header({ theme = 'light', onToggleTheme }) {
         </button>
       </div>
 
-      {/* The file's own disclaimer — first thing on the page, not a footnote. */}
-      <div role="note" className="disclaimer-banner">
-        <span aria-hidden="true" className="disclaimer-badge">
-          !
-        </span>
-        <p className="text-sm leading-relaxed">
-          <span className="font-semibold">Sample data — not a real company.</span>{' '}
-          {COMPANY.disclaimer} Every figure on this page is read from that sample file and nothing else.
-        </p>
-      </div>
-
       <div className="max-w-3xl">
         <p className="eyebrow">A company&rsquo;s story · filings read</p>
         <h1 className="mt-3 font-display text-4xl leading-[1.1] sm:text-5xl">{COMPANY.name}</h1>
